@@ -10,20 +10,14 @@
 | Location | JUD. VÂLCEA, MUN. RÂMNICU VÂLCEA, STR. TIMIS, NR.22, ET.P |
 | Website | [https://www.velpitar.ro](https://www.velpitar.ro) |
 | Careers | [https://velpitar.ro/cariere-vel-pitar/](https://velpitar.ro/cariere-vel-pitar/) |
-| Last Scraped | 2026-11-26 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (2)
+## Current Job Listings (1)
 
-_Generated: 2026-11-26T15:53:21.146Z_
+_Generated: 2026-11-30T17:32:52.406Z_
 
 ### MASINIST LA MASINI DE AMBALAT
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3426910](https://mediere.anofm.ro/app/module/mediere/job/3426910)
-- **Location:** DUMBRAVITA
-- **Status:** scraped
-
-### LUCRATOR GESTIONAR
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3415347](https://mediere.anofm.ro/app/module/mediere/job/3415347)
 - **Location:** DUMBRAVITA
 - **Status:** scraped
