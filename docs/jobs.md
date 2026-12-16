@@ -12,12 +12,6 @@
 | Careers | [https://velpitar.ro/cariere-vel-pitar/](https://velpitar.ro/cariere-vel-pitar/) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (1)
+## Current Job Listings (0)
 
-_Generated: 2026-12-16T01:39:22.445Z_
-
-### MASINIST LA MASINI DE AMBALAT
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3426910](https://mediere.anofm.ro/app/module/mediere/job/3426910)
-- **Location:** DUMBRAVITA
-- **Status:** scraped
+_Generated: 2026-12-16T16:24:24.177Z_
