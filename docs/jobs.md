@@ -10,11 +10,11 @@
 | Location | JUD. VÂLCEA, MUN. RÂMNICU VÂLCEA, STR. TIMIS, NR.22, ET.P |
 | Website | [https://www.velpitar.ro](https://www.velpitar.ro) |
 | Careers | [https://velpitar.ro/cariere-vel-pitar/](https://velpitar.ro/cariere-vel-pitar/) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-27T12:13:05.518Z_
+_Generated: 2026-12-28T14:56:08.640Z_
 
 ### INGINER MECANIC
 
