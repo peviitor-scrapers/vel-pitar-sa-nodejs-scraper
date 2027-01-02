@@ -10,11 +10,11 @@
 | Location | JUD. VÂLCEA, MUN. RÂMNICU VÂLCEA, STR. TIMIS, NR.22, ET.P |
 | Website | [https://www.velpitar.ro](https://www.velpitar.ro) |
 | Careers | [https://velpitar.ro/cariere-vel-pitar/](https://velpitar.ro/cariere-vel-pitar/) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-02 |
 
-## Current Job Listings (5)
+## Current Job Listings (4)
 
-_Generated: 2026-12-31T13:33:33.766Z_
+_Generated: 2027-01-02T12:42:38.019Z_
 
 ### INGINER MECANIC
 
@@ -37,11 +37,5 @@ _Generated: 2026-12-31T13:33:33.766Z_
 ### LUCRATOR GESTIONAR
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3475829](https://mediere.anofm.ro/app/module/mediere/job/3475829)
-- **Location:** DUMBRAVITA
-- **Status:** scraped
-
-### MASINIST LA MASINI DE AMBALAT
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3426910](https://mediere.anofm.ro/app/module/mediere/job/3426910)
 - **Location:** DUMBRAVITA
 - **Status:** scraped
